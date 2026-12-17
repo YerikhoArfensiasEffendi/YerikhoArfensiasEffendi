@@ -1,31 +1,46 @@
 <p align="center">
-  <img src="./assets/cover.jpg" alt="Yerikho Arfensias Effendi Banner" width="100%" />
+  <img src="./assets/cover.jpg" alt="Yerikho Arfensias Effendi Profile Banner" width="100%" />
 </p>
 
 <h1 align="center">Yerikho Arfensias Effendi</h1>
 
 <p align="center">
-  <strong>Systems Architect &amp; Full Stack Engineer</strong><br />
-  Merancang platform web 3D WebGL, sistem terdistribusi, riset telemetri jaringan latensi rendah, serta perangkat lunak otomasi industri.
+  <strong>Business Planner at <a href="https://kedirichemical.id/">PT Kediri Chemical Abadi</a> &middot; Systems Builder</strong><br />
+  <em>"A good listener, fast learner, leveraging modern technology and AI as practical tools to build structured business and software systems."</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Kediri%2C%20East%20Java%2C%20ID-0B192C?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Systems%20Architecture%20%26%20Full%20Stack-0B192C?style=flat-square&logo=codeforces&logoColor=38BDF8" alt="Focus" />
-  <img src="https://img.shields.io/badge/Affiliation-WARDONE%20%7C%20PT%20KCA-0B192C?style=flat-square&logo=github&logoColor=D4AF37" alt="Affiliation" />
-  <img src="https://komarev.com/ghpvc/?username=YerikhoArfensiasEffendi&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Role-Business%20Planner%20%26%20Systems%20Builder-18191B?style=flat-square&logoColor=D6C2A5" alt="Role" />
+  <img src="https://img.shields.io/badge/Company-PT%20Kediri%20Chemical%20Abadi-18191B?style=flat-square&logoColor=D6C2A5" alt="Company" />
+  <img src="https://img.shields.io/badge/Location-Kediri%2C%20East%20Java%2C%20ID-18191B?style=flat-square&logo=googlemaps&logoColor=D6C2A5" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=YerikhoArfensiasEffendi&style=flat-square&color=C5A880&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yerikho-effendi/">
+    <img src="https://img.shields.io/badge/LinkedIn-18191B?style=for-the-badge&logo=linkedin&logoColor=D6C2A5" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/yerikhoaeffendi/">
+    <img src="https://img.shields.io/badge/Instagram-@yerikhoaeffendi-18191B?style=for-the-badge&logo=instagram&logoColor=D6C2A5" alt="Instagram" />
+  </a>
+  <a href="https://kedirichemical.id/">
+    <img src="https://img.shields.io/badge/Website-kedirichemical.id-18191B?style=for-the-badge&logo=googlechrome&logoColor=D6C2A5" alt="kedirichemical.id" />
+  </a>
+  <a href="https://nirwana-art-studio.vercel.app">
+    <img src="https://img.shields.io/badge/Showcase-Nirwana%20Art%20Studio-18191B?style=for-the-badge&logo=vercel&logoColor=D6C2A5" alt="Nirwana Art Studio" />
+  </a>
 </p>
 
 ---
 
-## Ringkasan Profil
+## Profil Singkat
 
-Insinyur perangkat lunak dan arsitek sistem yang berfokus pada pengembangan platform web modern berperforma tinggi, grafis tiga dimensi interaktif di peramban, riset jaringan berlatensi rendah, serta digitalisasi proses bisnis korporasi.
+Perencana bisnis (*Business Planner*) di **PT Kediri Chemical Abadi** sekaligus pengembang sistem digital yang menjembatani strategi operasional industri, tata kelola perusahaan, dan rekayasa perangkat lunak modern.
 
-1. **Web Modern & Grafis 3D WebGL:** Membangun platform interaktif dengan Next.js, React, Three.js WebGL2, kompresi geometri Google Draco, penyaringan sensor giroskop, serta kompositor sentuh adaptif untuk perangkat seluler maupun desktop.
-2. **Telemetri Jaringan & Sistem Performa:** Mengembangkan riset stabilisasi jaringan jalur ganda (AetherPulse) serta utilitas penyetelan parameter jaringan Windows untuk mengurangi lonjakan jitter dan kehilangan paket.
-3. **Analisis Kuantitatif & Otomasi Alur Kerja:** Merancang sistem analisis data keuangan pasar modal berbasis Python serta mesin otomasi penjadwalan yang deterministik dan aman.
-4. **Platform Industri & Lembaga:** Membangun portal digital korporasi untuk manufaktur kimia (PT Kediri Chemical Abadi), platform edukasi (Micell Academy), serta situs profil resmi lembaga seni budaya (Nirwana Art Studio Wonosobo).
+1. **Perencanaan Bisnis & Transformasi Digital Industri:** Mengembangkan platform web korporasi, struktur operasional, kalkulator estimasi produksi, dan digitalisasi proses bisnis bagi industri manufaktur kimia serta *toll compounding* di [kedirichemical.id](https://kedirichemical.id/).
+2. **Pengembangan Platform Web Modern & Grafis 3D:** Membangun aplikasi web responsif berarsitektur modular dengan Next.js, React, TypeScript, Prisma PostgreSQL, serta pengalaman interaktif 3D WebGL berbasis Three.js dan kompresi Draco.
+3. **Analisis Data Keuangan & Otomasi Terjadwal:** Merancang perangkat lunak analisis fundamental dan kuantitatif pasar modal berbasis Python serta skrip otomasi alur kerja yang deterministik dan aman.
+4. **Riset Jaringan & Optimasi Performa:** Meneliti stabilisasi koneksi jalur ganda lintas benua (*AetherPulse*) serta menyusun paket penyetelan parameter jaringan dan runtime sistem Windows.
 
 ---
 
@@ -35,12 +50,12 @@ Insinyur perangkat lunak dan arsitek sistem yang berfokus pada pengembangan plat
 | :--- | :--- | :--- |
 | **[nirwana-art-studio](https://github.com/YerikhoArfensiasEffendi/nirwana-art-studio)** | Website resmi Nirwana Art Studio Wonosobo berbasis Next.js 15, TypeScript Strict, Prisma PostgreSQL, validasi Zod, serta sistem konten JSON terstruktur | [Kode](https://github.com/YerikhoArfensiasEffendi/nirwana-art-studio) &middot; [Live](https://nirwana-art-studio.vercel.app) |
 | **[wardone-website](https://github.com/YerikhoArfensiasEffendi/wardone-website)** | Platform komunitas 3D WebGL dengan Three.js, kompresi Draco (31 MB menjadi 5 MB), sensor giroskop perangkat, Web Audio API, dan kompositor sentuh adaptif | [Kode](https://github.com/YerikhoArfensiasEffendi/wardone-website) &middot; [Live](https://wardone.so791.com) |
-| **[aetherpulse](https://github.com/YerikhoArfensiasEffendi/aetherpulse)** | Riset penstabil jaringan jalur ganda (WiFi dan seluler serentak) untuk klien Android Kotlin serta edge relay server Go dan Python | [Kode](https://github.com/YerikhoArfensiasEffendi/aetherpulse) |
+| **[aetherpulse](https://github.com/YerikhoArfensiasEffendi/aetherpulse)** | Riset penstabil jaringan jalur ganda (WiFi dan seluler serentak) untuk klien Android Kotlin serta peladen relai tepi Go dan Python | [Kode](https://github.com/YerikhoArfensiasEffendi/aetherpulse) |
 | **[MicelAcademyproject](https://github.com/YerikhoArfensiasEffendi/MicelAcademyproject)** | Portal edukasi digital dan masterclass karir dengan React 18, Vite, Tailwind CSS, pemutar materi interaktif, dan katalog artikel | [Kode](https://github.com/YerikhoArfensiasEffendi/MicelAcademyproject) |
-| **[MoneyMaker](https://github.com/YerikhoArfensiasEffendi/MoneyMaker)** | Mesin analisis laporan keuangan korporasi dan riset kuantitatif saham pasar modal Indonesia dan global berbasis Python 3.12 | [Kode](https://github.com/YerikhoArfensiasEffendi/MoneyMaker) |
+| **[MoneyMaker](https://github.com/YerikhoArfensiasEffendi/MoneyMaker)** | Mesin analisis laporan keuangan korporasi dan riset kuantitatif saham pasar modal Indonesia serta global berbasis Python 3.12 | [Kode](https://github.com/YerikhoArfensiasEffendi/MoneyMaker) |
 | **[wardone-tools](https://github.com/YerikhoArfensiasEffendi/wardone-tools)** | Koleksi skrip penyetelan TCP IP Windows, stabilisasi WiFi dan USB tethering, serta pemasangan otomatis Microsoft Visual C++ Runtime | [Kode](https://github.com/YerikhoArfensiasEffendi/wardone-tools) |
 | **[Lazarus](https://github.com/YerikhoArfensiasEffendi/Lazarus)** | Ruang kerja otomasi terjadwal berbasis Python standar dan GitHub Actions dengan optimasi keputusan ekonomi deterministik | [Kode](https://github.com/YerikhoArfensiasEffendi/Lazarus) |
-| **[KediriChemicalAbadi](https://github.com/YerikhoArfensiasEffendi/KediriChemicalAbadi)** | Platform web korporasi PT Kediri Chemical Abadi dengan katalog produk kimia industri, kalkulator manufaktur, dan panduan kepatuhan mutu | [Kode](https://github.com/YerikhoArfensiasEffendi/KediriChemicalAbadi) |
+| **[KediriChemicalAbadi](https://github.com/YerikhoArfensiasEffendi/KediriChemicalAbadi)** | Platform web korporasi PT Kediri Chemical Abadi dengan katalog produk kimia industri, kalkulator manufaktur, dan panduan kepatuhan mutu | [Kode](https://github.com/YerikhoArfensiasEffendi/KediriChemicalAbadi) &middot; [Web](https://kedirichemical.id/) |
 
 ---
 
@@ -81,7 +96,7 @@ Insinyur perangkat lunak dan arsitek sistem yang berfokus pada pengembangan plat
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YerikhoArfensiasEffendi&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=D4AF37&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=YerikhoArfensiasEffendi&theme=tokyonight&hide_border=true&background=121316&stroke=C5A880&ring=C5A880&fire=D6C2A5&currStreakLabel=D6C2A5" alt="GitHub Streak" />
 </p>
 
 <div align="center">
@@ -91,22 +106,3 @@ Insinyur perangkat lunak dan arsitek sistem yang berfokus pada pengembangan plat
     <img src="https://raw.githubusercontent.com/YerikhoArfensiasEffendi/YerikhoArfensiasEffendi/output/github-snake-dark.svg" width="100%" alt="Contribution Matrix" />
   </picture>
 </div>
-
----
-
-## Kontak dan Kolaborasi
-
-<p align="center">
-  <a href="https://linkedin.com/in/YerikhoArfensiasEffendi">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/YerikhoArfensiasEffendi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://nirwana-art-studio.vercel.app">
-    <img src="https://img.shields.io/badge/Nirwana%20Art%20Studio-0E3A5D?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Nirwana Art Studio" />
-  </a>
-  <a href="https://wardone.so791.com/">
-    <img src="https://img.shields.io/badge/WARDONE%203D%20Web-070B19?style=for-the-badge&logo=threedotjs&logoColor=7AD1F5" alt="WARDONE" />
-  </a>
-</p>
